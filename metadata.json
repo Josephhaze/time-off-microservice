@@ -1,0 +1,5 @@
+{
+  "name": "Time-Off Microservice",
+  "description": "A robust microservice for managing employee time-off requests with real-time and batch synchronization with HCM systems, ensuring balance integrity.",
+  "requestFramePermissions": []
+}
